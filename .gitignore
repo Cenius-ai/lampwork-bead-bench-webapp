@@ -1,0 +1,15 @@
+# Local environment (copy .env.example if you need one)
+.env
+
+# Atomic-write temp files from the JSON store
+data/*.tmp
+
+# Deno debris
+deno.lock
+.deno/
+coverage/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/

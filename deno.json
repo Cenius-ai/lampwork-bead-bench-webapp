@@ -1,0 +1,25 @@
+{
+  "tasks": {
+    "start": "deno run --allow-net --allow-read --allow-write --allow-env main.ts",
+    "dev": "deno run --allow-net --allow-read --allow-write --allow-env main.ts",
+    "seed": "deno run --allow-read --allow-write --allow-env src/seed_cli.ts",
+    "test": "deno test --allow-read --allow-write --allow-env tests/",
+    "check": "deno check main.ts src/seed_cli.ts tests/"
+  },
+  "fmt": {
+    "lineWidth": 100,
+    "exclude": [
+      "data",
+      "*.md"
+    ]
+  },
+  "lint": {
+    "exclude": [
+      "data",
+      "public"
+    ]
+  },
+  "compilerOptions": {
+    "strict": true
+  }
+}

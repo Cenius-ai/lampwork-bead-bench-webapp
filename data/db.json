@@ -1,0 +1,225 @@
+{
+  "users": [
+    {
+      "id": "7f63b7a3-ca82-4b05-b626-72da3a78f693",
+      "email": "cenius@cenius.ai",
+      "username": "cenius",
+      "displayName": "Cenius Demo",
+      "passwordSalt": "OsDv8W+FmOG/L3oBgC/esg==",
+      "passwordHash": "SdOEWFZ5AQUJPHlqiE6Wfce+9q+JxfeOc9nAJOXorms=",
+      "createdAt": "2026-10-08T20:28:01.217Z"
+    }
+  ],
+  "sessions": [],
+  "rods": [
+    {
+      "id": "07c4799a-b18b-4de1-99cd-d02098bac957",
+      "colourCode": "NS-013 Star White",
+      "colourName": "Star White",
+      "coe": 33,
+      "diameterMm": 7,
+      "rodsInStock": 42,
+      "location": "Rack A, tube 1",
+      "notes": "Workhorse opal. Keep the garage flame short so it does not boil.",
+      "createdAt": "2026-10-08T08:28:01.116Z",
+      "updatedAt": "2026-10-08T08:28:01.116Z"
+    },
+    {
+      "id": "3072e1f3-53f2-4531-bdae-746b10fe563b",
+      "colourCode": "GA-Cobalt 1",
+      "colourName": "Cobalt Blue",
+      "coe": 33,
+      "diameterMm": 7,
+      "rodsInStock": 18,
+      "location": "Rack A, tube 2",
+      "notes": "Deep transparent blue; over-reducing brings grey streaks.",
+      "createdAt": "2026-10-07T20:28:01.116Z",
+      "updatedAt": "2026-10-07T20:28:01.116Z"
+    },
+    {
+      "id": "ad8b9147-4ae7-4f09-806a-f0aa95caeb17",
+      "colourCode": "NS-077 Ruby Slippers",
+      "colourName": "Ruby Red",
+      "coe": 33,
+      "diameterMm": 8,
+      "rodsInStock": 6,
+      "location": "Rack B, tube 1",
+      "notes": "Striking colour. Reorder before the midsummer commission run.",
+      "createdAt": "2026-10-07T08:28:01.116Z",
+      "updatedAt": "2026-10-07T08:28:01.116Z"
+    },
+    {
+      "id": "59d65788-c90f-4092-9529-cd37c62e6a44",
+      "colourCode": "GA-Amber Purple",
+      "colourName": "Amber Purple",
+      "coe": 33,
+      "diameterMm": 7,
+      "rodsInStock": 24,
+      "location": "Rack B, tube 2",
+      "notes": "Kiln-strikes purple when held at 560 °C.",
+      "createdAt": "2026-10-06T20:28:01.116Z",
+      "updatedAt": "2026-10-06T20:28:01.116Z"
+    },
+    {
+      "id": "494d7df3-e5de-4a9f-a588-4f41d417e6f4",
+      "colourCode": "GA-Teal Sparkle",
+      "colourName": "Teal Sparkle",
+      "coe": 33,
+      "diameterMm": 7,
+      "rodsInStock": 15,
+      "location": "Rack B, tube 3",
+      "notes": "Sparkle frit settles low in the gather; encase before shaping.",
+      "createdAt": "2026-10-06T08:28:01.116Z",
+      "updatedAt": "2026-10-06T08:28:01.116Z"
+    },
+    {
+      "id": "4ef3b6e5-e6a9-43ab-852d-a9c52f6bfe83",
+      "colourCode": "EFF-204 Opaque White",
+      "colourName": "Opaque White",
+      "coe": 104,
+      "diameterMm": 5,
+      "rodsInStock": 31,
+      "location": "Soft glass shelf",
+      "notes": "Soft glass kept for the teaching bench, never mixed with the 33 COE basket.",
+      "createdAt": "2026-10-05T20:28:01.116Z",
+      "updatedAt": "2026-10-05T20:28:01.116Z"
+    },
+    {
+      "id": "6f5694da-d8fa-44ab-b396-db1aa08796f8",
+      "colourCode": "EFF-076 Pastel Yellow",
+      "colourName": "Pastel Yellow",
+      "coe": 104,
+      "diameterMm": 5,
+      "rodsInStock": 12,
+      "location": "Soft glass shelf",
+      "notes": "Kept for beginner classes.",
+      "createdAt": "2026-10-05T08:28:01.116Z",
+      "updatedAt": "2026-10-05T08:28:01.116Z"
+    },
+    {
+      "id": "d943cb53-b065-4488-85aa-a556d86d0a84",
+      "colourCode": "BS-092 Silver Mist",
+      "colourName": "Silver Mist",
+      "coe": 96,
+      "diameterMm": 6,
+      "rodsInStock": 9,
+      "location": "Soft glass shelf",
+      "notes": "Frit blends only; too stiff for the small mandrels.",
+      "createdAt": "2026-10-04T20:28:01.116Z",
+      "updatedAt": "2026-10-04T20:28:01.116Z"
+    }
+  ],
+  "batches": [
+    {
+      "id": "c2627dd5-90a4-4564-b136-cca1e5201bbb",
+      "batchName": "Midsummer earrings, run A",
+      "beadCount": 48,
+      "glassColourCodes": "GA-Cobalt 1, NS-013 Star White",
+      "rampRateCPerHour": 200,
+      "holdTempC": 510,
+      "holdMinutes": 60,
+      "coolRateCPerHour": 90,
+      "notes": "Cobalt swirls over a white core; came out clear with no chill marks.",
+      "createdAt": "2026-10-07T08:28:01.116Z",
+      "updatedAt": "2026-10-07T08:28:01.116Z"
+    },
+    {
+      "id": "aa2489b3-45f0-4690-a223-9db7b511f6e3",
+      "batchName": "Amber purple colour test",
+      "beadCount": 12,
+      "glassColourCodes": "GA-Amber Purple",
+      "rampRateCPerHour": 220,
+      "holdTempC": 560,
+      "holdMinutes": 45,
+      "coolRateCPerHour": 120,
+      "notes": "Longer hold at 560 °C developed the purple; hold at 45 min is the keeper.",
+      "createdAt": "2026-10-05T20:28:01.116Z",
+      "updatedAt": "2026-10-05T20:28:01.116Z"
+    },
+    {
+      "id": "09b1b44b-37b7-4d00-b256-b5aaa1b65319",
+      "batchName": "Studio open day demonstration beads",
+      "beadCount": 63,
+      "glassColourCodes": "EFF-204 Opaque White, EFF-076 Pastel Yellow",
+      "rampRateCPerHour": 180,
+      "holdTempC": 520,
+      "holdMinutes": 90,
+      "coolRateCPerHour": 100,
+      "notes": "Soft glass batch. Slow ramp, no cracks across the whole run.",
+      "createdAt": "2026-10-04T08:28:01.116Z",
+      "updatedAt": "2026-10-04T08:28:01.116Z"
+    }
+  ],
+  "commissions": [
+    {
+      "id": "f0a49a88-7893-410c-8c92-4122aa2fbe1e",
+      "title": "Midsummer hoop earrings, set of three",
+      "customerName": "Rowan Ellery",
+      "customerEmail": "rowan.ellery@example.com",
+      "beadDescription": "Three cobalt and white swirl hoops, 20 mm, matched pairs.",
+      "mandrelSizeMm": 3.2,
+      "quantity": 3,
+      "status": "open",
+      "notes": "Customer collects from the studio on the Saturday.",
+      "dueDate": "2026-10-12",
+      "createdAt": "2026-10-08T20:28:01.116Z",
+      "updatedAt": "2026-10-08T20:28:01.116Z"
+    },
+    {
+      "id": "0966d4d4-fe6c-4248-bd05-1b9ca7fef2ae",
+      "title": "Wedding gift paperweight",
+      "customerName": "Nadia Brant",
+      "customerEmail": "nadia.brant@example.com",
+      "beadDescription": "One 40 mm paperweight with an amber purple core under clear.",
+      "mandrelSizeMm": 6.4,
+      "quantity": 1,
+      "status": "in-progress",
+      "notes": "Core marvered and ready for the second encasement pass.",
+      "dueDate": "2026-10-20",
+      "createdAt": "2026-10-08T20:28:01.116Z",
+      "updatedAt": "2026-10-08T20:28:01.116Z"
+    },
+    {
+      "id": "f0498864-fbaf-4a30-8f69-294a3076a3ec",
+      "title": "Teal sparkle bracelet beads",
+      "customerName": "Marta Oyelaran",
+      "customerEmail": "marta.oyelaran@example.com",
+      "beadDescription": "Twenty four spacer beads, 10 mm, teal sparkle with silver frit.",
+      "mandrelSizeMm": 2.4,
+      "quantity": 24,
+      "status": "open",
+      "notes": "Waiting on the resupply of silver mist frit.",
+      "dueDate": "2026-10-27",
+      "createdAt": "2026-10-08T20:28:01.116Z",
+      "updatedAt": "2026-10-08T20:28:01.116Z"
+    },
+    {
+      "id": "e1877471-00fd-4d64-a3f4-4eb8229f465e",
+      "title": "Teaching studio sample set",
+      "customerName": "Harbour Glass Studio",
+      "customerEmail": "studio@harbourglass.example",
+      "beadDescription": "Twelve demonstration beads for the beginner class display board.",
+      "mandrelSizeMm": 4.8,
+      "quantity": 12,
+      "status": "complete",
+      "notes": "Delivered and pinned to the class board.",
+      "dueDate": "2026-10-05",
+      "createdAt": "2026-10-08T20:28:01.116Z",
+      "updatedAt": "2026-10-08T20:28:01.116Z"
+    },
+    {
+      "id": "49998402-8ef6-423c-978a-3fb52ca9113f",
+      "title": "Market keyring fobs, bulk",
+      "customerName": "Cove Market",
+      "customerEmail": "orders@covemarket.example",
+      "beadDescription": "Forty keyring fobs with a small round bead on a wire loop.",
+      "mandrelSizeMm": 3.2,
+      "quantity": 40,
+      "status": "cancelled",
+      "notes": "Market stall cancelled; customer will rebook for the winter fair.",
+      "dueDate": "2026-10-15",
+      "createdAt": "2026-10-08T20:28:01.116Z",
+      "updatedAt": "2026-10-08T20:28:01.116Z"
+    }
+  ]
+}
