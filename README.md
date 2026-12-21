@@ -81,7 +81,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-No external services required: the entire admin panel runs from this Full-stack app repo (63 files). Top-level layout: `data/`, `public/`, `src/`, `tests/`. Run `./install.sh` once to install packages and populate demo data — the app is ready to use immediately after. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
+No external services required: the entire admin panel runs from this Full-stack app repo (50 files). Top-level layout: `data/`, `public/`, `src/`, `tests/`. Run `./install.sh` once to install packages and populate demo data — the app is ready to use immediately after. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
